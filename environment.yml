@@ -1,0 +1,36 @@
+name: smpp
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - boto3
+  - botocore
+  - git
+  - h5py
+  - ipyfilechooser
+  - ipykernel
+  - ipywidgets
+  - jupyterlab
+  - jupyterlab-git
+  - matplotlib
+  - notebook
+  - numpy
+  - pandas
+  - pillow
+  - pystackreg
+  - python-dotenv
+  - s3transfer
+  - scikit-image
+  - scikit-learn
+  - scipy
+  - seaborn
+  - shap
+  - tifffile
+  - trackpy
+  - umap-learn
+  - hdbscan
+  - shapiq
+  - upsetplot
+  - shapely
+  - shapelysmooth
+  - scikit-dimension

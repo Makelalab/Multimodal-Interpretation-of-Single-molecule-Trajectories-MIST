@@ -1,0 +1,21 @@
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python
+__pycache__/
+*.pyc
+
+# local configuration with storage credentials
+config.env
+.env
+
+# run outputs
+*.log
+*.pickle
+*.pkl
+*.npz
+
+# OS
+Thumbs.db
+.DS_Store
