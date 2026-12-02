@@ -1,6 +1,8 @@
 # MIST: Multimodal Interpretation of Single-molecule Trajectories
 
-[![DOI](https://img.shields.io/badge/DOI-10.64898%2F2026.11.05.764606-blue)](https://doi.org/10.64898/2026.11.05.764606)
+[![bioRxiv](https://img.shields.io/badge/bioRxiv-10.64898%2F2026.11.05.764606-bd2736)](https://doi.org/10.64898/2026.11.05.764606)
+[![BioImage Archive](https://img.shields.io/badge/BioImage%20Archive-10.6019%2FS--BIAD4520-007c82)](https://doi.org/10.6019/S-BIAD4520)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
 <p align="center">
   <img src="images/MIST.png" width="989" alt="MIST">
@@ -34,9 +36,10 @@ To reproduce the reference run on MISTD_v0.1, make the four selections in sectio
 
 To use your own data, adapt the strain-to-protein maps (section 2), review the feature drop lists against the PCA and LDA rankings (section 3), and keep the native HDBSCAN labels (section 7).
 
-### Test data
+## Data
+MISTD v0.1, the multimodal dataset (live *E. coli*; 7.8M localisations, 0.3M trajectories, 5.7k cells, 3+ biological replicates), can be used to test the pipeline.
+Raw movies (.h5), Omnipose cell masks and tracking tables are available at the BioImage Archive: [S-BIAD4520](https://doi.org/10.6019/S-BIAD4520).
 
-MISTD v0.1, the multimodal dataset of the preprint (live *E. coli*; 7.8M localisations, 0.3M trajectories, 5.7k cells, 3+ biological replicates), can be used to test the pipeline.
 
 ## Installation
 
